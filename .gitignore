@@ -1,0 +1,17 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Build y cobertura
+dist/
+build/
+coverage/
+
+# Sistema y logs
+.DS_Store
+Thumbs.db
+*.log
