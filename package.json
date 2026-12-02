@@ -1,0 +1,9 @@
+{
+  "name": "feria-andina",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "npm test --prefix api && npm test --prefix web",
+    "typecheck": "npm run typecheck --prefix api && npm run typecheck --prefix web"
+  }
+}

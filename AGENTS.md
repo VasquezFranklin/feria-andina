@@ -21,6 +21,8 @@ Ejecutar desde `web/` (o con `--prefix web`):
 - Ubicar los tests junto al archivo probado usando el sufijo `*.test.ts` (ej. `archivo.test.ts`).
 - Mantener los nombres de archivos, símbolos y mensajes de dominio en español de forma consistente.
 - Hacer commits chicos, enfocados y con mensajes claros (ej. `feat: ...`, `chore: ...`, `docs: ...`).
+- En backend (`api/`), usar siempre consultas SQL parametrizadas y seleccionar solo las columnas necesarias (evitar `SELECT *`), validando entradas con respuestas `{ error }` sin exponer trazas internas.
+- En frontend (`web/`), usar hooks tipados de Redux (`useAppDispatch`, `useAppSelector`), CSS Modules tipados sin `any` y `key` estables por ID de dominio.
 
 ## Lo que la IA NO debe hacer
 - **No** incluir credenciales, tokens, claves ni archivos `.env` en el repositorio.
